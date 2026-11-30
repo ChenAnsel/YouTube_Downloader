@@ -1,4 +1,3 @@
-:::writing{variant="document" id="63821"}
 # 🎬 YouTube Downloader Pro
 
 **YouTube Downloader Pro** 是一款使用 Python 開發的桌面影片下載管理工具，採用 CustomTkinter 打造現代化深色介面，整合 yt-dlp 與 FFmpeg，提供影片搜尋、預覽、格式選擇及下載管理功能。
@@ -187,4 +186,3 @@ Project: YouTube Downloader Pro
 ---
 
 ⭐ 如果你喜歡這個專案，歡迎 Star 本專案！
-:::
